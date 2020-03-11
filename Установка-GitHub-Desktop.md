@@ -1,3 +1,3 @@
 # Установка GitHub Desktop
 
-[Скачать: GitHub Desktop](https://desktop.github.com/)
+* [Ссылка на скачивание: GitHub Desktop](https://desktop.github.com/)
