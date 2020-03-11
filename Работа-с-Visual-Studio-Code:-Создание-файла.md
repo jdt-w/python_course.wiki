@@ -1,0 +1,1 @@
+Работа с Visual Studio Code: Создание файла 
